@@ -171,8 +171,8 @@ test("every process step appears in order", () => {
 
 test("the price list is rendered exactly as quoted", () => {
   const expected = {
-    en: ["USD 1,000", "from USD 3,000", "from USD 75"],
-    es: ["USD 1.000", "desde USD 3.000", "desde USD 75"]
+    en: ["USD 500", "from USD 2,000", "from USD 30"],
+    es: ["USD 500", "desde USD 2.000", "desde USD 30"]
   };
   for (const [lang, prices] of Object.entries(expected)) {
     for (const price of prices) {

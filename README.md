@@ -92,9 +92,9 @@ Quoted by the client, in US dollars:
 
 | Service | Price |
 | --- | --- |
-| Landing page | 1 000 |
-| Website, 5+ pages | from 3 000 |
-| Illustrations | from 75 per image |
+| Landing page | 500 |
+| Website, 5+ pages | from 2 000 |
+| Illustrations | from 30 per image |
 
 FAQ terms confirmed by the owner on 2026-10-23: landing pages take 2–3 weeks
 and five-page sites 4–6 weeks with materials ready. One alternative concept

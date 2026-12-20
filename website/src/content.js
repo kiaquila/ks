@@ -308,7 +308,7 @@ export const content = {
         {
           id: "landing",
           name: "Landing page",
-          price: "USD 1,000",
+          price: "USD 500",
           note: "A single-page site for a small business or a solo practice, done end to end.",
           features: [
             "Up to 8 sections on one page",
@@ -321,7 +321,7 @@ export const content = {
         {
           id: "website",
           name: "Website, 5+ pages",
-          price: "from USD 3,000",
+          price: "from USD 2,000",
           note: "A multi-page site with one consistent structure.",
           features: [
             "Sitemap and content structure",
@@ -334,7 +334,7 @@ export const content = {
         {
           id: "illustrations",
           name: "Illustrations",
-          price: "from USD 75",
+          price: "from USD 30",
           note: "Illustration work, priced per image.",
           features: [
             "One original illustration based on your brief",
@@ -357,7 +357,7 @@ export const content = {
         {
           "id": "website-price",
           "question": "How much does a landing page or a multi-page website cost?",
-          "answer": "A landing page with up to eight sections costs USD 1,000, including structure, light editing of your copy, custom design and development for desktop, tablet and mobile. A five-page website starts at USD 3,000 and includes a sitemap, content structure, responsive design and development, and one standard form. Both packages include two rounds of revisions, testing, launch and source code. Domain, hosting, paid assets, plugins and subscriptions are separate."
+          "answer": "A landing page with up to eight sections costs USD 500, including structure, light editing of your copy, custom design and development for desktop, tablet and mobile. A five-page website starts at USD 2,000 and includes a sitemap, content structure, responsive design and development, and one standard form. Both packages include two rounds of revisions, testing, launch and source code. Domain, hosting, paid assets, plugins and subscriptions are separate."
         },
         {
           "id": "timeline",
@@ -640,7 +640,7 @@ export const content = {
         {
           id: "landing",
           name: "Landing",
-          price: "USD 1.000",
+          price: "USD 500",
           note: "Un sitio de una página para un pequeño negocio o un emprendimiento, de punta a punta.",
           features: [
             "Hasta 8 secciones en una sola página",
@@ -653,7 +653,7 @@ export const content = {
         {
           id: "website",
           name: "Sitio de 5+ páginas",
-          price: "desde USD 3.000",
+          price: "desde USD 2.000",
           note: "Un sitio de varias páginas con una estructura consistente.",
           features: [
             "Mapa del sitio y estructura de contenidos",
@@ -666,7 +666,7 @@ export const content = {
         {
           id: "illustrations",
           name: "Ilustraciones",
-          price: "desde USD 75",
+          price: "desde USD 30",
           note: "Creación de ilustraciones, precio por imagen.",
           features: [
             "Una ilustración original a partir de tu brief",
@@ -689,7 +689,7 @@ export const content = {
         {
           "id": "website-price",
           "question": "¿Cuánto cuesta una landing o un sitio de varias páginas?",
-          "answer": "Una landing de hasta ocho secciones cuesta USD 1.000 e incluye estructura, edición ligera de tus textos, diseño a medida y desarrollo para computadora, tablet y celular. Un sitio de cinco páginas cuesta desde USD 3.000 e incluye mapa del sitio, estructura de contenidos, diseño adaptable, desarrollo y un formulario estándar. Ambos paquetes incluyen dos rondas de cambios, pruebas, publicación y código fuente. El dominio, hosting, recursos pagos, plugins y suscripciones se pagan aparte."
+          "answer": "Una landing de hasta ocho secciones cuesta USD 500 e incluye estructura, edición ligera de tus textos, diseño a medida y desarrollo para computadora, tablet y celular. Un sitio de cinco páginas cuesta desde USD 2.000 e incluye mapa del sitio, estructura de contenidos, diseño adaptable, desarrollo y un formulario estándar. Ambos paquetes incluyen dos rondas de cambios, pruebas, publicación y código fuente. El dominio, hosting, recursos pagos, plugins y suscripciones se pagan aparte."
         },
         {
           "id": "timeline",
